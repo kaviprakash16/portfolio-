@@ -95,7 +95,7 @@ final List<Map<String, dynamic>> kProjects = [
     'title': 'ClientSync CRM',
     'desc':
         'Took dual ownership as Business Analyst and Developer — running stakeholder interviews, preparing the BRD and delivering the solution end-to-end using Flutter, showcasing full BA-to-Dev capability.',
-    'tags': ['Flutter', 'Dart', 'Supabase'],
+    'tags': ['Flutter', 'Dart', 'CRM'],
     'icon': Icons.people_rounded,
   },
 ];
